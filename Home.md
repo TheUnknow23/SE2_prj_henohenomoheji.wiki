@@ -10,3 +10,5 @@ A project by Henohenomoheji group:
 Where to find the app on Heroku:
 - Releases at **[Henoheno App](https://henoheno-app.herokuapp.com/)**
 - Develop branch deploys at **[Henoheno App Develop](https://henoheno-develop.herokuapp.com/)**
+
+The Apiary Documentation can be found at **https://henohenoapi1.docs.apiary.io/#**
