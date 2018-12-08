@@ -11,4 +11,4 @@ Where to find the app on Heroku:
 - Releases at **[Henoheno App](https://henoheno-app.herokuapp.com/)**
 - Develop branch deploys at **[Henoheno App Develop](https://henoheno-develop.herokuapp.com/)**
 
-The Apiary Documentation can be found at **https://henohenoapi1.docs.apiary.io/#**
+The Apiary Documentation can be found on **[apiary](https://henohenoapi1.docs.apiary.io/#)** or **[swaggerhub](https://app.swaggerhub.com/apis-docs/apidocss/henohenodoc/0.0.1)**
